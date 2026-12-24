@@ -38,6 +38,7 @@ public class BuiltInPatternTests
         new object[] { "dashcoin2", "X" + new string('a', 33), "X" + new string('a', 10) },
         new object[] { "fantomcoin", "6" + new string('a', 94), "6" + new string('a', 5) },
         new object[] { "monero", "4A" + new string('a', 93), "4C" + new string('a', 93) },
+        new object[] { "nano", "nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3", "nano_2t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3" },
         new object[] { "sumokoin", "Sumoo" + new string('a', 94), "Sumo" + new string('a', 94) }
     };
 
