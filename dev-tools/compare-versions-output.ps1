@@ -45,6 +45,7 @@ $regexPatterns = @(
     "dashcoin2"
     "fantomcoin"
     "monero"
+    "nano"
     "sumokoin"
 )
 
