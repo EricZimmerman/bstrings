@@ -108,6 +108,7 @@ Run `bstrings.exe -p` to see this list. To use a built in pattern, supply its na
   ipv6            Finds IP version 6 addresses
   mac             Finds MAC addresses
   monero          Finds Monero wallet addresses
+  nano            Finds Nano wallet addresses
   reg_path        Finds paths related to Registry hives
   sid             Finds Microsoft Security Identifiers (SID)
   ssn             Finds US Social Security Numbers
