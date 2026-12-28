@@ -39,6 +39,7 @@ internal static class BuiltInPatterns
         Descriptions.Add("dashcoin2", "Finds DashCoin wallet addresses (7|X)*");
         Descriptions.Add("fantomcoin", "Finds Fantomcoin wallet addresses");
         Descriptions.Add("monero", "\tFinds Monero wallet addresses");
+        Descriptions.Add("nano", "\tFinds Nano wallet addresses");
         Descriptions.Add("sumokoin", "Finds SumoKoin wallet addresses");
 
         Patterns.Add("bitcoin", @"\b[13][a-km-zA-HJ-NP-Z1-9]{25,34}\b");
@@ -49,6 +50,7 @@ internal static class BuiltInPatterns
         Patterns.Add("dashcoin2", "(7|X)[a-zA-Z0-9]{33}");
         Patterns.Add("fantomcoin", "6[0-9a-zA-Z]{94}");
         Patterns.Add("monero", "4[0-9AB][0-9a-zA-Z]{93}|4[0-9AB][0-9a-zA-Z]{104}");
+        Patterns.Add("nano", @"\b(nano|xrb)_[13][13-9a-km-uw-z]{59}\b");
         Patterns.Add("sumokoin", "Sumoo[0-9a-zA-Z]{94}");
 
 
