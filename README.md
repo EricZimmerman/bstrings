@@ -6,7 +6,7 @@ addresses, SIDs, paths, wallet addresses and more). On Windows, locked files are
 
 | | |
 |---|---|
-| **Version** | 2026.12.0 |
+| **Version** | 2027.1.1 |
 | **Download** | [.NET 10](https://download.ericzimmermanstools.com/net/bstrings.zip) (recommended) &middot; [.NET Framework 4.7.2](https://download.ericzimmermanstools.com/bstrings.zip) |
 | **All tools** | [ericzimmerman.github.io](https://ericzimmerman.github.io) or [Get-ZimmermanTools](https://download.ericzimmermanstools.com/Get-ZimmermanTools.zip), which downloads them all and keeps them current |
 | **Changes** | [ChangeLog](https://ericzimmerman.github.io/changelog/) |
@@ -140,9 +140,10 @@ are reported and the rest is still searched. Reading locked files through raw di
 | `0` | Success. Any file is valid input, so file contents never give 1; an empty redirected input is 0 too |
 | `1` | The tool failed: invalid arguments, a missing `-f` or `-d` path, a file it can't open or read (locked and the raw read also failed, IO errors), or an `-o` file that can't be written. Folders under `-d` that can't be read are reported (`Unable to read folder <path>: <reason>`) and the rest is still processed |
 
-## What's new in 2026.12
+## What's new in 2027.1
 
 - New built in pattern `nano` (`--lr nano`): finds Nano (XNO) wallet addresses, both `nano_` and the older `xrb_`
+- Updated libraries.
 
 ## What's new in 2026.10
 
